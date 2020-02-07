@@ -41,7 +41,7 @@ _Figure 1: Tar and Tuolumne test basins (top) are shown relative to the Contiguo
 
 After the LAI normalization fix, LIS/WRF-Hydro is able to produce nearly equivalent hydrographs to a control WRF-Hydro simulation (Figure 2) in the Tar River basin. This is true in both the upper basin (e.g. USGS 02081500 and USGS 02082770) as well as the lower basin (e.g. USGS 02083500 and USGS 02084000). These results demonstrate that the coupling of LIS and WRF-Hydro through the ESMF regridding scheme and the NUOPC caps is capable of producing an equivalent hydrograph to WRF-Hydro using the Noah-MP v.4.0.1 LSM without unexpected results or anomalies.
 
-![Tar River Basin Streamflow](images/LIS_Hydro_Report_Figure2.png)
+![Tar River Basin Streamflow](images/LIS_Hydro_Report_Figure2_noObs.png)
 _Figure 2: WRF-Hydro (red) and LIS/WRF-Hydro (blue) streamflow are shown at USGS Gauge 02081500 (Tar River headwaters; top left), USGS Gauge 02082770 (Swift Creek at Hilliardston, NC; top right), USGS Gauge 02083500 (Tar River at Tarboro, NC; bottom left), and USGS Gauge 02084000 (Tar River at Greenville, NC)._
 
 ## Tar River Basin Surface Variables
@@ -55,5 +55,5 @@ _Figure 3: WRF-Hydro (red) and LIS/WRF-Hydro (blue) Tar River domain basin avera
 
 Streamflow is benchmarked in the Tuolumne basin for LIS/WRF-Hydro. WRF-Hydro and LIS/WRF-Hydro are both relatively close at USGS gauge 1129000, near the outlet of the basin; however, streamflow is impacted late in the season by differences in the snowmelt scheme. Early in the simulation, initial conditions appear to impact baseflow in the hydrograph; however, differences in snowmelt affect hydrologic response later in the 2016 water year. This is likely due to differences in the snow albedo scheme between Noah-MP in LIS/WRF-Hydro and WRF-Hydro. While there are some differences in this basin, these results still demonstrate that the hydrologic response between the two models is correct with respect to timing of major streamflow peaks.
 
-![Tuolumne Basin Variables](images/LIS_Hydro_Report_Figure4.png)
+![Tuolumne Basin Variables](images/LIS_Hydro_Report_Figure4_noObs.png)
 _Figure 4: WRF-Hydro (red) and LIS/WRF-Hydro (blue) USGS Gauge 11290000 (Tuolumne River near Modesto, CA; left) streamflow and Tuolumne River domain basin average (excluding water grid points) snow water equivalent (SNEQV; right)._
