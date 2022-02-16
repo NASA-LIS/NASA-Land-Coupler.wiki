@@ -1,4 +1,4 @@
-#  LISHydro runtime configuration      #
+#  NASA Land Coupler Runtime Configuration  #
 ### Components
 ```
 lnd: yes|no
